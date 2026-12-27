@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded fictional study metadata] --> B[Directed links to older synthetic records]
+  B --> C[Incoming citation and reference features]
+  A --> D[Evidence-readiness synthetic label]
+  C --> E[Stratified logistic model and holdout]
+  D --> E
+  E --> F[Score interpretation and provenance graph]

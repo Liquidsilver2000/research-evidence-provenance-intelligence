@@ -1,0 +1,26 @@
+[project]
+name = "research-evidence-provenance-intelligence"
+version = "1.0.0"
+description = "Synthetic research evidence-readiness scoring and provenance graphs"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "streamlit>=1.54,<2",
+  "numpy>=2.0,<3",
+  "pandas>=2.2,<4",
+  "plotly>=6.0,<7",
+  "scikit-learn>=1.6,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<10", "ruff>=0.11,<1", "pip-audit>=2.8,<3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
