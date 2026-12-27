@@ -7,7 +7,7 @@ dependencies = [
   "streamlit>=1.54,<2",
   "numpy>=2.0,<3",
   "pandas>=2.2,<4",
-  "plotly>=6.0,<7",
+  "plotly>=6.0,<8",
   "scikit-learn>=1.6,<2",
 ]
 
