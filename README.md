@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The project uses Pytho
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic research-evidence controls, provenance metrics, and evidence analysis.*
+
+![Provenance graph](assets/screenshots/02_analytical_workflow.png)
+
+*Provenance graph: traces synthetic evidence relationships across the research workflow.*
+
 ## Repository structure
 
 `app.py` contains evidence and provenance views; `src/model.py` generates the graph, derives features, and evaluates the classifier; `tests/` verify graph direction and scoring; `docs/` contains supporting documentation.
